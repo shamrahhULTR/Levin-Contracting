@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}">
+{{ROBOTS}}
+<link rel="canonical" href="{{URL}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Levin Contracting, Inc.">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:url" content="{{URL}}">
+<meta property="og:image" content="{{OG_IMG}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0A1430">
+<link rel="icon" type="image/png" href="/assets/img/favicon.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,550;9..144,650&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/main.css">
+{{SCHEMA}}
+<!-- Analytics: paste GA4 / call-tracking snippet here before launch -->
+</head>
+<body class="{{BODY_CLASS}}">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="topbar">
+  <div class="container topbar__inner">
+    <p>Serving Virginia Beach, Norfolk, Chesapeake, Portsmouth &amp; Suffolk since 1995</p>
+    <div class="topbar__links">
+      <span>Class A Licensed &amp; Insured</span>
+      <a href="tel:{{PHONE_TEL}}">{{PHONE}}</a>
+      <a class="topbar__fb" href="https://www.facebook.com/levincontracting" target="_blank" rel="noopener" aria-label="Levin Contracting on Facebook">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.4 21v-8.1h2.7l.4-3.1h-3.1V7.8c0-.9.25-1.5 1.54-1.5h1.66V3.5c-.29-.04-1.28-.12-2.43-.12-2.4 0-4.05 1.46-4.05 4.15v2.36H7.4v3.1h2.72V21h3.28Z"/></svg>
+      </a>
+    </div>
+  </div>
+</div>
+
+<header class="site-header" data-header>
+  <div class="container site-header__inner">
+    <a class="brand" href="/" aria-label="Levin Contracting, Inc. — Home">
+      <img src="/assets/img/levin-logo.png" alt="Levin Contracting, Inc. — blue roofline logo" width="592" height="312">
+    </a>
+    <nav class="site-nav" aria-label="Main" data-nav>
+      <ul class="site-nav__list">
+        <li class="has-drop">
+          <button type="button" aria-expanded="false" data-drop-toggle>Services</button>
+          <ul class="drop">{{SERVICES_NAV}}</ul>
+        </li>
+        <li class="has-drop">
+          <button type="button" aria-expanded="false" data-drop-toggle>Service Areas</button>
+          <ul class="drop">{{CITIES_NAV}}</ul>
+        </li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/gallery/">Our Work</a></li>
+        <li><a href="/reviews/">Reviews</a></li>
+        <li><a href="/financing/">Financing</a></li>
+      </ul>
+      <div class="site-nav__cta">
+        <a class="header-phone" href="tel:{{PHONE_TEL}}">
+          <span class="header-phone__label">Call us today</span>
+          <span class="header-phone__num">{{PHONE}}</span>
+        </a>
+        <a class="btn btn--solid" href="/contact/">Free Estimate</a>
+      </div>
+    </nav>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Open menu" data-nav-toggle>
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+{{CONTENT}}
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div class="site-footer__brand">
+      <a class="brand brand--footer" href="/">
+        <img src="/assets/img/levin-logo-white.png" alt="Levin Contracting, Inc. — roofline logo" width="592" height="312" loading="lazy">
+      </a>
+      <p class="site-footer__tag">The roof over your head since 1995. Locally owned, Class A licensed roofing for homes and commercial properties across Hampton Roads.</p>
+      <a class="social-link" href="https://www.facebook.com/levincontracting" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.4 21v-8.1h2.7l.4-3.1h-3.1V7.8c0-.9.25-1.5 1.54-1.5h1.66V3.5c-.29-.04-1.28-.12-2.43-.12-2.4 0-4.05 1.46-4.05 4.15v2.36H7.4v3.1h2.72V21h3.28Z"/></svg>
+        <span>Follow our work on Facebook</span>
+      </a>
+      <address>
+        Levin Contracting, Inc.<br>
+        201 Horace Ave<br>
+        Virginia Beach, VA 23462<br>
+        <a href="tel:{{PHONE_TEL}}">{{PHONE}}</a><br>
+        <a href="mailto:{{EMAIL}}">{{EMAIL}}</a>
+      </address>
+      <p class="site-footer__hours">Mon&ndash;Fri 8:00am&ndash;5:00pm</p>
+    </div>
+    <nav aria-label="Services">
+      <p class="site-footer__head">Services</p>
+      <ul>{{FOOTER_SERVICES}}</ul>
+    </nav>
+    <nav aria-label="Service areas">
+      <p class="site-footer__head">Service Areas</p>
+      <ul>{{FOOTER_CITIES}}</ul>
+    </nav>
+    <nav aria-label="Company">
+      <p class="site-footer__head">Company</p>
+      <ul>{{FOOTER_COMPANY}}</ul>
+    </nav>
+  </div>
+  <div class="container site-footer__trust">
+    <span>Virginia Class A Contractor</span>
+    <span>GAF Certified&trade; Contractor</span>
+    <span>Licensed &amp; Insured</span>
+    <span>4.7&#9733; on Google</span>
+    <span>Locally Owned &amp; Operated</span>
+  </div>
+  <div class="container site-footer__legal">
+    <p>&copy; {{YEAR}} Levin Contracting, Inc. All rights reserved.</p>
+    <p>Trusted roof repair &amp; replacement in Hampton Roads, Virginia.</p>
+    <p>Powered by <a href="https://whosystem.com" target="_blank" rel="noopener">Whosystems</a></p>
+  </div>
+</footer>
+
+<div class="mobile-bar" role="region" aria-label="Quick contact">
+  <a class="mobile-bar__call" href="tel:{{PHONE_TEL}}">Call {{PHONE}}</a>
+  <a class="mobile-bar__quote" href="/contact/">Free Estimate</a>
+</div>
+
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>
